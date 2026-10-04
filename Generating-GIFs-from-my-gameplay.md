@@ -13,4 +13,5 @@ ffmpeg -i aw2_1.mov -vf scale=1920:1080 -c:v libx264 -b:v 14M -preset slow -c:a 
 How to convert to .mp4 preview?
 
 ```bash
-ffmpeg -i aw2_1.mp4 -t 5 -vf "scale=1280:720,fps=30" -c:v libx264 -crf 26 -preset slow -c:a aac -b:a 128k -movflags +faststart aw2_1_preview.mp4```
+ffmpeg -i aw2_1.mp4 -t 5 -vf "scale=1280:720,fps=30" -c:v libx264 -crf 26 -preset slow -c:a aac -b:a 128k -movflags +faststart aw2_1_preview.mp4
+```
