@@ -4,6 +4,9 @@ How to convert to .mp4?
 ffmpeg -i aw2_1.mov -vf scale=1920:1080 -c:v libx264 -b:v 14M -preset slow -c:a aac -b:a 128k -movflags +faststart aw2_1_1080p_web.mp4
 ```
 
+```bash
+ffmpeg -i LegoBatman_Legacy_of_the_Dark_Knight_2.mov -vf scale=1920:1080 -c:v libx264 -crf 23 -preset slow -c:a aac -b:a 128k -movflags +faststart LegoBatman_Legacy_of_the_Dark_Knight_2.mp4```
+
 How to convert to .mp4 preview?
 
 ```bash
